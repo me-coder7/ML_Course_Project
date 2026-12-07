@@ -1,0 +1,23 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Notebook runtime outputs / archives
+ml_assignment_v4_outputs/
+ml_assignment_fashionmnist_outputs/
+ml_assignment_regression_updated/
+*_results.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+.vscode/
+.idea/

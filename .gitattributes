@@ -1,0 +1,4 @@
+# Track large Fashion-MNIST files with Git LFS (GitHub enforces a 100 MB limit on standard Git objects)
+datasets/Fashion-MNIST_Classification/fashion-mnist_train.csv filter=lfs diff=lfs merge=lfs -text
+datasets/Fashion-MNIST_Classification/fashion-mnist_test.csv filter=lfs diff=lfs merge=lfs -text
+datasets/Fashion-MNIST_Classification/train-images-idx3-ubyte filter=lfs diff=lfs merge=lfs -text
